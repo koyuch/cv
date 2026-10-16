@@ -1,5 +1,5 @@
 # Michal Kožuch
-**Senior Big Data & Backend Developer**
+**Senior Data & AI Engineer** (Big Data, Backend, LLM Applications)
 
 📧 [{{email}}](mailto:{{email}}) | 📱 [{{phone}}](tel:{{phone}})  
 🔗 [linkedin.com/in/michal-kozuch](https://www.linkedin.com/in/michal-kozuch/) | 💻 [github.com/koyuch](https://github.com/koyuch)  
@@ -9,7 +9,7 @@
 ---
 
 ## Summary
-Highly experienced Big Data and Backend Developer with over 13 years of professional programming expertise. Proven ability to work with diverse technology stacks, specializing in Java, Scala, and Python for stream and batch processing. Adept at designing and implementing solutions within diverse infrastructures, including on-premises, EC2, and Kubernetes environments, across various providers and architectural setups. Strong background in full-stack development, database management (SQL & NoSQL), and applying machine learning concepts.
+Data and Backend Engineer with over 13 years of professional programming expertise, moving towards AI/ML engineering. Builds production data and AI systems: stream and batch processing in Java, Scala, and Python, cloud platforms (AWS, Azure, Kubernetes, Terraform), and backend services. Recent AI work includes an LLM-based chatbot platform for a major European bank (semantic routing, PII anonymization with NER models and Azure OpenAI). Academic background in artificial intelligence and optimization (genetic programming, particle swarm optimization, multi-robot control). Strong background in full-stack development and SQL & NoSQL databases.
 
 ---
 
@@ -37,10 +37,11 @@ Highly experienced Big Data and Backend Developer with over 13 years of professi
 - **ORMs**: SQLAlchemy, SQLModel, Doctrine ORM
 
 ### AI/ML & Data Processing
-- Named Entity Recognition (spaCy, Stanza, HuggingFace Transformers)
-- OpenAI API integration (including Azure OpenAI)
-- Pandas, NumPy, SciPy
-- Optimization algorithms (PSO, Evolutionary algorithms)
+- **LLM applications**: RAG (LangChain), OpenAI API integration (including Azure OpenAI), semantic routing, LLM-based PII anonymization
+- **NLP**: Named Entity Recognition (spaCy, Stanza, HuggingFace Transformers)
+- **Data science**: Pandas, NumPy, SciPy
+- **Optimization / AI**: Particle Swarm Optimization, genetic programming, evolutionary algorithms
+- **MLOps-relevant**: CI/CD, Docker, Kubernetes, Terraform, streaming data pipelines (Flink, Kafka)
 
 ### Hardware & Embedded Systems
 - Raspberry Pi development, OpenWRT
@@ -96,13 +97,13 @@ Highly experienced Big Data and Backend Developer with over 13 years of professi
     *   **Stack:** Kubernetes on AWS EKS, Helm, Kafka, Confluent Schema Registry (Avro), NiFi, Flink (Flink Kubernetes Operator), Java 17, Gradle.
     *   Built Flink jobs: field encryption via HashiCorp Vault, anti-money laundering detection, blocking transactions to receivers on a PostgreSQL blacklist, and per-country transaction aggregation.
     *   Used Flink SQL client/server; set up the build/deploy environment and Kubernetes operator tooling.
-*   **Project Highlight (Raiffeisen Bank, Major European Bank - Chatbot Development & Deployment, Jan 2024 - Dec 2024):**
-    *   **Infrastructure:** Managed AWS resources using Terraform, Kubernetes; implemented CI/CD pipelines with GitHub Actions.
-    *   **Data Processing & Anonymization:** Engineered logging and anonymization pipelines using AWS Kinesis, Athena (with Lambda User Defined Functions).
+*   **Project Highlight (Raiffeisen Bank, Major European Bank - AI Chatbot Development & Deployment, Jan 2024 - Dec 2024):**
+    *   **Data Processing & Anonymization:** Engineered logging and PII anonymization pipelines for chatbot data using AWS Kinesis, Athena (with Lambda User Defined Functions).
         *   Initial anonymization employed Named Entity Recognition models (spaCy, Stanza, Huggingface).
         *   Second iteration utilized Azure's OpenAI API for enhanced anonymization.
+    *   **Semantic routing & RAG:** Built on top of an existing LangChain-based RAG chatbot; enhanced semantic routing to intelligently invoke internal microservices via API.
     *   **Microservices:** Developed and integrated a FastAPI-based microservice (Python, SQLModel, SQLite) for chatbot backend support.
-    *   Enhanced semantic routing for the chatbot to intelligently invoke internal microservices via API.
+    *   **Infrastructure:** Managed AWS resources using Terraform, Kubernetes; implemented CI/CD pipelines with GitHub Actions.
 
 ---
 
@@ -203,6 +204,7 @@ Gymnasium Grösslingová 18 | Bratislava, Slovakia
 
 ## Personal Projects
 
+*   **AI development "factory" (in progress):** Self-hosted setup on a Raspberry Pi: Forgejo issue tracker triggers automated AI coding agents (custom Python orchestration) to work on tickets. (Python, Forgejo, LLM agents, Raspberry Pi)
 *   **CV Project:** Source code and build system for this curriculum vitae. Uses Pandoc & LaTeX with GitHub Actions to generate a PDF from Markdown.
     *   [github.com/koyuch/cv](https://github.com/koyuch/cv)
 *   **think-nix:** Advanced NixOS configurations and utilities for local PC "deployment". (Nix)
