@@ -26,9 +26,10 @@ Highly experienced Big Data and Backend Developer with over 13 years of professi
 - **Ecosystem**: Hadoop (HDFS), extensive SQL dialects
 
 ### Cloud & Infrastructure
-- **Cloud Platforms**: AWS (Terraform, Kinesis, Athena, Lambda, EKS, EC2, S3, ...), Azure
-- **Containerization**: Docker, Kubernetes
-- **CI/CD**: GitHub Actions, GitLab
+- **Cloud Platforms**: AWS (Terraform, Kinesis, Athena, Lambda, EKS, ECS, EC2, S3, CloudWatch, ...), Azure (AKS)
+- **Containerization**: Docker, Kubernetes, Helm
+- **CI/CD**: Jenkins, GitHub Actions, GitLab, SonarQube
+- **Other**: HashiCorp Vault, Apache Avro, Confluent Schema Registry
 
 ### Web Development
 - **Backend**: FastAPI, Spring Boot, Flask, Nette, Laravel, Lumen, REST APIs
@@ -61,16 +62,41 @@ Highly experienced Big Data and Backend Developer with over 13 years of professi
 
 ## Experience
 
-**Big Data Developer** | triviadata
-(Sep 2019 - Present) | Bratislava, Slovakia (Remote)
+**Key Engineer** | EPAM Systems
+(Sep 2025 - Sep 2026) | Remote
 
-*   Engaged with several clients, utilizing various technology stacks.
+*   **Project:** Discovery and Migration for AWS ProServe project for the end client Mimecast (client: Amazon Web Services UK).
+*   Designed and implemented automated Python migration solutions for content objects, databases, and metadata during an Azure-to-AWS platform transition.
+*   Prepared and maintained infrastructure for the migration platforms (Azure/AWS) using Terraform.
+*   Developed and managed Jenkins CI pipelines: Terraform deployments, SonarQube quality checks, linters (ruff, mypy), Terraform validations (fmt, validate, tflint, checkov), testing, Docker image builds, artifact releases, and deployments to AKS, ECS, and Lambda using Terraform and Helm.
+*   Implemented error handling, data integrity validation, and monitoring/logging; performed unit testing, performance tuning, and integrity checks.
+*   Executed proof-of-concept migrations of small customer datasets (~1 million objects), performed performance testing, and refined processes based on results.
+*   Authored migration documentation, runbooks, and knowledge transfer materials; ran knowledge transfer sessions with customer teams.
+*   Provided technical support for migrations of up to five customers.
+
+---
+
+**Big Data Developer / Key Engineer** | triviadata
+(Sep 2019 - Aug 2025) | Bratislava, Slovakia (Remote)
+
+*   Small big data company focused on stream processing and backend systems; engaged with clients in the telecom, fintech, insurance, banking, and public sectors, utilizing various technology stacks.
 *   **Languages & Data Processing:**
     *   Developed solutions using Scala, Java, Python, and various SQL dialects.
     *   Implemented stream processing with Apache Flink, Kafka Streams, and Apache NiFi.
     *   Executed batch processing tasks using Apache Spark.
     *   Managed and queried data in PostgreSQL, Hive, and HBase within Hadoop environments.
-*   **Recent Project Highlight (Major European Bank - Chatbot Development & Deployment):**
+    *   Worked in on-premises and cloud environments, primarily AWS (EC2, EKS, Lambda) and Kubernetes on Azure; monitored services via AWS CloudWatch.
+*   **Project: Fraud Detection (State Treasury of Slovakia, Jan 2023 - Aug 2025):**
+    *   Built a system identifying suspicious companies from public data; incoming transactions are evaluated and flagged into one of 20 predefined risk types.
+    *   **Stack:** PostgreSQL, Apache NiFi (API data retrieval and storage), API server for transaction input, computing engine for risk assessment, shared storage for flagged transaction files.
+    *   Designed the platform: database architecture, tables, indexes, triggers, and functions; ACID SQL queries; duplicity elimination and table partitioning.
+    *   Developed and optimized NiFi pipelines; deployed to the client's production and maintained it, resolving pipeline bugs.
+*   **Project: Cloud Data Pipelines POC (Major Local Bank, Jan 2025 - Aug 2025):**
+    *   Demo/POC of cloud-based data pipelines, user-friendly for non-technical staff, with encrypted fields.
+    *   **Stack:** Kubernetes on AWS EKS, Helm, Kafka, Confluent Schema Registry (Avro), NiFi, Flink (Flink Kubernetes Operator), Java 17, Gradle.
+    *   Built Flink jobs: field encryption via HashiCorp Vault, anti-money laundering detection, blocking transactions to receivers on a PostgreSQL blacklist, and per-country transaction aggregation.
+    *   Used Flink SQL client/server; set up the build/deploy environment and Kubernetes operator tooling.
+*   **Project Highlight (Raiffeisen Bank, Major European Bank - Chatbot Development & Deployment, Jan 2024 - Dec 2024):**
     *   **Infrastructure:** Managed AWS resources using Terraform, Kubernetes; implemented CI/CD pipelines with GitHub Actions.
     *   **Data Processing & Anonymization:** Engineered logging and anonymization pipelines using AWS Kinesis, Athena (with Lambda User Defined Functions).
         *   Initial anonymization employed Named Entity Recognition models (spaCy, Stanza, Huggingface).
