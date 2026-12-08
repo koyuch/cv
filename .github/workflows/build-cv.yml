@@ -19,6 +19,7 @@ jobs:
       env:
         CV_EMAIL: ${{ secrets.CV_EMAIL }}
         CV_PHONE: ${{ secrets.CV_PHONE }}
+        CV_PHONE_CZ: ${{ secrets.CV_PHONE_CZ }}
       run: |
         chmod +x build.sh
         ./build.sh

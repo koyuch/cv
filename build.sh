@@ -29,12 +29,14 @@ fi
 # Load configuration
 EMAIL=""
 PHONE=""
+PHONE_CZ=""
 
 # Check for environment variables first (GitHub Actions)
 if [ -n "$CV_EMAIL" ] && [ -n "$CV_PHONE" ]; then
     echo -e "${YELLOW}Using environment variables for configuration${NC}"
     EMAIL="$CV_EMAIL"
     PHONE="$CV_PHONE"
+    PHONE_CZ="$CV_PHONE_CZ"
 elif [ -f "config.local" ]; then
     echo -e "${YELLOW}Loading configuration from config.local${NC}"
     source config.local
@@ -44,10 +46,19 @@ else
     PHONE="+421 XXX XXX XXX"
 fi
 
+PHONE_TEL=$(printf '%s' "$PHONE" | tr -cd '+0-9')
+PHONE_CZ_LINK=""
+if [ -n "$PHONE_CZ" ]; then
+    PHONE_CZ_TEL=$(printf '%s' "$PHONE_CZ" | tr -cd '+0-9')
+    PHONE_CZ_LINK=" | [CZ $PHONE_CZ](tel:$PHONE_CZ_TEL)"
+fi
+
 # Substitute variables in markdown
 echo -e "${YELLOW}Substituting variables...${NC}"
 sed -e "s/{{email}}/$EMAIL/g" \
     -e "s/{{phone}}/$PHONE/g" \
+    -e "s/{{phone_tel}}/$PHONE_TEL/g" \
+    -e "s@{{phone_cz}}@$PHONE_CZ_LINK@g" \
     -e "s/📧/**Email**:/g" \
     -e "s/📱/**Phone**:/g" \
     -e "s/🔗/**LinkedIn**:/g" \

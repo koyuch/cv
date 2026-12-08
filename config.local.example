@@ -3,3 +3,4 @@
 
 EMAIL="your.email@example.com"
 PHONE="+421 XXX XXX XXX"
+PHONE_CZ="" # Optional Czech number in +420 format

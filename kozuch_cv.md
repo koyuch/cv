@@ -1,7 +1,7 @@
 # Michal Kožuch
 **Senior Data & AI Engineer** (Big Data, Backend, LLM Applications)
 
-📧 [{{email}}](mailto:{{email}}) | 📱 [{{phone}}](tel:{{phone}})  
+📧 [{{email}}](mailto:{{email}}) | 📱 [SK {{phone}}](tel:{{phone_tel}}){{phone_cz}}\
 🔗 [linkedin.com/in/michal-kozuch](https://www.linkedin.com/in/michal-kozuch/) | 💻 [github.com/koyuch](https://github.com/koyuch)  
 📄 [github.com/koyuch/cv/blob/main/kozuch_cv.md](https://github.com/koyuch/cv/blob/main/kozuch_cv.md)  
 📍 Bratislava / Klokočov, Slovakia / Frýdlant nad Ostravicí, Czechia (primarily seeking remote opportunities)

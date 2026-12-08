@@ -21,6 +21,7 @@ To use the automated build, you need to set these repository secrets:
 2. Add these secrets:
    - `CV_EMAIL`: Your email address
    - `CV_PHONE`: Your phone number
+   - `CV_PHONE_CZ`: Your Czech phone number in `+420` format (optional)
 
 **Note**: The build script will use GitHub secrets (environment variables) if available, otherwise it falls back to local config files.
 
@@ -65,6 +66,7 @@ brew install --cask mactex
    ```bash
    EMAIL="your.email@example.com"
    PHONE="+421 XXX XXX XXX"
+   PHONE_CZ="" # Optional Czech number in +420 format
    ```
 
 3. Build the PDF:
@@ -77,7 +79,7 @@ The generated PDF will be saved to `output/kozuch_cv.pdf`.
 
 ### Build Script Features
 
-- Substitutes `{{email}}` and `{{phone}}` placeholders
+- Displays separately clickable phone numbers labeled `SK` and, when configured, `CZ`
 - Professional PDF formatting with proper margins and fonts
 - Error handling and colored output
 - Automatic output directory creation
